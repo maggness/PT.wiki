@@ -35,8 +35,3 @@ De app is voor mensen die een bepaald spel willen spelen met andere mensen die o
 ## Wireframe:
 
 ![Profiel Wireframe](https://github.com/maggness/PT/blob/main/Extras/images/WireframeProfile.png)![Select Wireframe](https://github.com/maggness/PT/blob/main/Extras/images/WireframeSelect.png)
-
-# Week 1 // Backend
-
-## Intro van deze week
-Ik ben
