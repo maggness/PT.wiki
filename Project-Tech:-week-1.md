@@ -5,3 +5,15 @@ In ben begonnen met het installeren van bash en ubuntu. DIt ging niet heel erg s
 
 ### Opdrachten van deze week
 Ik ben begonnen met tutorial.sh en het ging eigenlijk wel goed, was hier en daar even trial en error maar google was een grote hulp. Ook heb ik het samen met Fabian en Sietse gemaakt dus we konden elkaar goed helpen. Toen ik klaar was kwam er een code uit: _bWFnZ25lc3MK_.
+
+Ik ben daarna begonnen met het schrijven van job stories: 
+
+Wanneer ik zin heb om een spel te spelen met iemand, wil ik kunnen zoeken op games, zodat ik iemand kan vinden voor een bepaald spel.
+
+Wanneer ik iemand van mijn niveu zoek, wil ik mensen op niveu kunnen zien, zodat ik makkelijk een keuze kan maken
+
+Wanneer ik iemand tegen kom, wil ik een bericht kunnen sturen, zodat ik kan afspreken om iets te spelen.
+
+Wanneer ik tevreden ben met iemand, wil ik gematched blijven, zodat ik later weer kan spelen
+
+Wanneer ik heb gespeeld met iemand, wil ik mensen kunnen laten weten hoe het was, zodat ik andere mensen kan informeren.
