@@ -1,1 +1,1 @@
-Welcome to the PorjectTech wiki van Tim de Roller!
+Welcome to the Porject Tech wiki of Tim de Roller!
