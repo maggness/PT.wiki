@@ -14,4 +14,4 @@ Dependencies zijn models die required zijn tijdens het runnen en devDependencies
 
 Het verschil tussen local en global dependencies, local worden geinstalleerd waar jij je npm in het mapje node_modules en global wordt ergens in je systeem gezet zodat het allemaal bij elkaar zit. Zo kan de data gepakt worden door alles. _(Copes, F. (2018, 16 augustus). npm global or local packages. https://flaviocopes.com/npm-packages-local-global/. https://flaviocopes.com/npm-packages-local-global/)_
 
-Je kan scrips maken 
+Je kan scrips maken en dat in je package.json linken met een naam. Hier kan je dan met npm die naam aanroepen en het bijbehorende script runnen.
