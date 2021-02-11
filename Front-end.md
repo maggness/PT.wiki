@@ -10,8 +10,8 @@ Als je dit toepast zorg je ervoor dat je de meeste stabiliteit heb voor browsers
 
 Je hebt ook graceful degradation. Hier laat je je gebruikers weten wat er van je app te gebruiken is op welke browsers. Je laat bijvoorbeeld weten dat een bepaalde feature niet te gebruiken is op edge omdat edge ba- euh het niet ondersteunt.
 
-_freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+_freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/_
 
-Graceful degradation versus progressive enhancement - W3C Wiki. (z.d.). www.w3.org. Geraadpleegd op 11 februari 2021, van https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement
+_Graceful degradation versus progressive enhancement - W3C Wiki. (z.d.). www.w3.org. Geraadpleegd op 11 februari 2021, van https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement_
 
-Gustafson, A., Cheinman, K., McGovern, G., Dauer, J., Bucher, A., & Glushien, N. (2008, 7 oktober). Understanding Progressive Enhancement. A List Apart. https://alistapart.com/article/understandingprogressiveenhancement/_
+_Gustafson, A., Cheinman, K., McGovern, G., Dauer, J., Bucher, A., & Glushien, N. (2008, 7 oktober). Understanding Progressive Enhancement. A List Apart. https://alistapart.com/article/understandingprogressiveenhancement/_
