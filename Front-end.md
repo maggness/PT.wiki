@@ -15,3 +15,37 @@ _freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why 
 _Graceful degradation versus progressive enhancement - W3C Wiki. (z.d.). www.w3.org. Geraadpleegd op 11 februari 2021, van https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement_
 
 _Gustafson, A., Cheinman, K., McGovern, G., Dauer, J., Bucher, A., & Glushien, N. (2008, 7 oktober). Understanding Progressive Enhancement. A List Apart. https://alistapart.com/article/understandingprogressiveenhancement/_
+
+# Front-end week 2
+
+# HTML
+
+Ik focus me op het toevoegen en verwijderen van spellen bij iemand zijn profiel.
+Bij een profiel kan je zien wat iemand zijn tag, platform's en leeftijd is.
+Ook kan je zien wat voor spellen er gespeeld worden en op welke platforms dat zijn.
+
+Je kan:
+* Spellen toevoegen aan je profiel
+* Spellen verwijderen van je profiel
+* Selecteren op welk platform je een spel speelt
+* Spellen vinden op genre
+
+Je kan van de home pagina naar je profiel navigeren door op je profiel knop te drukken.
+Hier zie je gelijk je informatie, welke spellen je heb geselecteerd, dat je deze spellen
+ook weer kan verwijderen en dat je spellen kan toevoegen.
+
+Je heb een profiel foto en een banner. Elk spel en genre heeft een achtergrond foto van
+het spel zodat je makkelijk kan zien welk spel het is.
+
+Ook heb ik een schets gemaakt van de HTML:
+
+[foto]
+
+# Javascript
+
+Ik heb een kleine lijst met interacties die je kan doen:
+* Een spel toevoegen bij een profiel
+* Een spel verwijderen van je profiel
+
+Deze spellen haal ik uit de database en het wordt opgeslagen bij je profiel.
+
