@@ -39,7 +39,7 @@ het spel zodat je makkelijk kan zien welk spel het is.
 
 Ook heb ik een schets gemaakt van de HTML:
 
-[foto]
+![HTML ontwerp](https://github.com/maggness/PT/blob/main/Extras/images/wireflowMetHTML.png)
 
 # Javascript
 
