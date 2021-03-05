@@ -26,6 +26,7 @@ De 3e laag is Javascript. Met Javascript kan je mensen een leukere en interactiv
 # Scope
 
 https://www.w3schools.com/js/js_scope.asp
+
 https://scotch.io/tutorials/understanding-scope-in-javascript
 
 # Context
