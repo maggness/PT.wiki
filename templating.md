@@ -30,4 +30,4 @@ Als je data in ejs wilt laten zien moet je `<%= %>` gebruiken, klein voorbeeld:
   <%= hetSpel.name %> | <%= hetSpel.genre %>
 <% });%>
 ```
-Hier laat hij alle dingen zien van spel.
+Op deze manier kan je door de database heen gaan en een lijst laten zien van de dingen in de database.
