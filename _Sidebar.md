@@ -3,6 +3,7 @@
 * [Job Stories](https://github.com/maggness/PT/wiki/story)
 * [Requirements](https://github.com/maggness/PT/wiki/requirements)
 * [Interface](https://github.com/maggness/PT/wiki/interface)
+* [Codeplan](https://github.com/maggness/PT/wiki/codeplan)
 * [Design & Styling](https://github.com/maggness/PT/wiki/design)
 
 ## Configuration
@@ -10,7 +11,6 @@
 * [Text Editor](https://github.com/maggness/PT/wiki/editor)
 * [Command Line](https://github.com/maggness/PT/wiki/cli)
 * [Coding standards](https://github.com/maggness/PT/wiki/standards)
-* [Codeplan](https://github.com/maggness/PT/wiki/codeplan)
 * [Deployment](https://github.com/maggness/PT/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/maggness/PT/wiki/templating)
