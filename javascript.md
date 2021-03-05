@@ -10,6 +10,8 @@ Bronnen: _Progressive Enhancement: What It Is, And How To Use It? (2009, 22 apri
 
 _Gustafson, A., Cheinman, K., McGovern, G., Dauer, J., Bucher, A., & Glushien, N. (2008, 7 oktober). Understanding Progressive Enhancement. A List Apart. https://alistapart.com/article/understandingprogressiveenhancement/_
 
+_freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/_
+
 ## Progressive Enhancement toepassen
 
 De eerste manier hoe je het toepast is door semantisch correcte HTML te grbuiken. Hier kunnen alle browers goed op terug vallen en weet je zeker dat iedereen je app kan gebruiken. Ook kunnen hierdoor bijvoorbeeld screenreaders je app ook door lezen. HTML is hierdoor ook de basis van de taart als je terug kijkt naar de metafoor.
