@@ -10,6 +10,18 @@ Bronnen: _Progressive Enhancement: What It Is, And How To Use It? (2009, 22 apri
 
 _Gustafson, A., Cheinman, K., McGovern, G., Dauer, J., Bucher, A., & Glushien, N. (2008, 7 oktober). Understanding Progressive Enhancement. A List Apart. https://alistapart.com/article/understandingprogressiveenhancement/_
 
+## Progressive Enhancement toepassen
+
+De eerste manier hoe je het toepast is door semantisch correcte HTML te grbuiken. Hier kunnen alle browers goed op terug vallen en weet je zeker dat iedereen je app kan gebruiken. Ook kunnen hierdoor bijvoorbeeld screenreaders je app ook door lezen. HTML is hierdoor ook de basis van de taart als je terug kijkt naar de metafoor.
+
+Laag 2 is de CSS. Hiermee style je dat pagina en maak je alles mooi. Maar als zijn bijvoobeeld bepaalde browers zijn die iets niet ondersteunen kunnen die je app nog steeds gebruiken omdat de 1e laag wel correct is. Als je terug kijkt naar de metafoor zijn dit de randen waar je marsepein op doet.
+
+De 3e laag is Javascript. Met Javascript kan je mensen een leukere en interactive ervering geven op je website. Als je terug kijkt naar de metafoor zijn dit de kaarsje op de taart
+
+![Cake](https://github.com/maggness/PT/blob/main/Extras/images/cake.png)
+
+
+
 # Context
 # Scope
 # Hoisting
