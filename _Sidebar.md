@@ -17,7 +17,11 @@
 * [Database structure](https://github.com/maggness/PT/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/maggness/PT/wiki/javascript)
-* [progressive-enhancement](https://github.com/maggness/PT/wiki/javascript#progressive-enhancement)
+* [Progressive-enhancement](https://github.com/maggness/PT/wiki/javascript#progressive-enhancement)
+* [Context](https://github.com/maggness/PT/wiki/javascript#Context)
+* [Scope](https://github.com/maggness/PT/wiki/javascript#Scope)
+* [Hoisting](https://github.com/maggness/PT/wiki/javascript#Hoisting)
+* [Closure](https://github.com/maggness/PT/wiki/javascript#Closure)
 * [Component](https://github.com/maggness/PT/wiki/component)
 
 ## Meta 
