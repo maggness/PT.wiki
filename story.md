@@ -1,4 +1,6 @@
-## Ik ben begonnen met het schrijven van job stories: 
+#Job stories
+
+### Ik ben begonnen met het schrijven van job stories: 
 
 _Wanneer ik_ zin heb om een spel te spelen met iemand, _wil ik_ kunnen zoeken op games, _zodat ik_ iemand kan vinden voor een bepaald spel.
 
