@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/maggness/PT/wiki/editor)
 * [Command Line](https://github.com/maggness/PT/wiki/cli)
 * [Coding standards](https://github.com/maggness/PT/wiki/standards)
-* [Linters](https://github.com/maggness/PT/wiki/linters)
+* [Codeplan](https://github.com/maggness/PT/wiki/codeplan)
 * [Deployment](https://github.com/maggness/PT/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/maggness/PT/wiki/templating)
