@@ -1,6 +1,6 @@
 # Ik heb feedback gehad op mijn werk van backend via Github. 
 
-### Feedback Front-end van Jonah op week 1:
+### Feedback `Front-end` van Jonah op `week 1`:
 
 Netjes gedaan @maggness! Inderdaad alle opdrachten netjes gemaakt.
 
@@ -12,7 +12,7 @@ Mocht je nog verder willen proberen met learnyounode, schiet me een berichtje op
 
 _https://github.com/cmda-bt/be-course-20-21/issues/13_
 
-### Feedback Front-end van Jonah op week 2: 
+### Feedback `Front-end` van Jonah op `week 2`: 
 
 Hey Tim,
 
@@ -24,7 +24,7 @@ Verder ziet het ernaar uit dat je goed op weg bent, ga zo door!
 
 _https://github.com/cmda-bt/be-course-20-21/issues/75_
 
-### Feedback Project Tech van Jonah op week 2:
+### Feedback `Project-Tech` van Jonah op `week 2` :
 
 Yo Tim!
 
