@@ -10,6 +10,7 @@ _Wanneer ik_ tevreden ben met iemand, _wil ik_ gematched blijven, _zodat ik_ lat
 
 _Wanneer ik_ heb gespeeld met iemand, _wil ik_ mensen kunnen laten weten hoe het was, _zodat ik_ andere mensen kan informeren.
 
+## Mijn keuze 
 En hier heb ik de bovenste uitgekozen maar wel iets verandert: _Wanneer ik_ zin heb om een spel te spelen met iemand, _wil ik_ kunnen zien welke games iemand speelt, _zodat ik_ iemand kan vinden voor een bepaald spel.
 
 Ik heb deze gekozen omdat het me leuk lijkt om te maken. Het idee is dat je dan aan iemand zijn profiel een spel kan koppelen en ook zelf spellen toevoegen die nog niet in het systeem staan.
