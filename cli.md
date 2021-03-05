@@ -5,3 +5,5 @@ In ben begonnen met het installeren van bash en ubuntu. Dit ging niet heel erg s
 Wist ook nog van mijn stage van MBO dat je wat stomme dingen kon bekijken, zoals telnet towel.blinkenlights.nl. :)
 
 ![Starwars Bash](https://github.com/maggness/PT/blob/main/Extras/images/StarwarsDing.PNG)
+
+Ik ben begonnen met tutorial.sh en het ging eigenlijk wel goed, was hier en daar even trial en error maar google was een grote hulp. Ook heb ik het samen met Fabian en Sietse gemaakt dus we konden elkaar goed helpen. Toen ik klaar was kwam er een code uit: _bWFnZ25lc3MK_.
