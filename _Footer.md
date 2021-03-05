@@ -1,3 +1,1 @@
-Wiki for Blok Tech | Tim de Roller | Tech2 |
-
-:)
+| Wiki for Blok Tech | Tim de Roller | Tech2 | :) |
