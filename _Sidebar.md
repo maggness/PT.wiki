@@ -18,8 +18,8 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/maggness/PT/wiki/javascript)
 * [Progressive-enhancement](https://github.com/maggness/PT/wiki/javascript#progressive-enhancement)
-* [Context](https://github.com/maggness/PT/wiki/javascript#Context)
 * [Scope](https://github.com/maggness/PT/wiki/javascript#Scope)
+* [Context](https://github.com/maggness/PT/wiki/javascript#Context)
 * [Hoisting](https://github.com/maggness/PT/wiki/javascript#Hoisting)
 * [Closure](https://github.com/maggness/PT/wiki/javascript#Closure)
 * [Component](https://github.com/maggness/PT/wiki/component)
