@@ -17,7 +17,7 @@
 * [Database structure](https://github.com/maggness/PT/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/maggness/PT/wiki/javascript)
-- [progressive-enhancement](https://github.com/maggness/PT/wiki/javascript#progressive-enhancement)
+* [progressive-enhancement](https://github.com/maggness/PT/wiki/javascript#progressive-enhancement)
 * [Component](https://github.com/maggness/PT/wiki/component)
 
 ## Meta 
