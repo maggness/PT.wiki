@@ -15,3 +15,19 @@ zoals het moet. Ik vind het ook overzichtelijk hoe je de code moet typen: `<% vo
 
 Bij handlebars maak je gebruik van deze haakjes voor de code `{}`. Veel van de code ziet er
 gewoon uit als een lap text en daar hou ik niet zo van.
+
+# Gebruik van EJS
+
+Om EJS te gebruiken moet je boven in je javascript bestand dit zetten:
+```
+app.set("view engine", "ejs")
+app.set("views", path.join(__dirname, "views"))
+```
+
+Als je data in ejs wilt laten zien moet je `<%= %>` gebruiken, klein voorbeeld:
+```
+<% spel.forEach(function(hetSpel) { %>
+  <%= hetSpel.name %> | <%= hetSpel.genre %>
+<% });%>
+```
+Hier laat hij alle dingen zien van spel.
