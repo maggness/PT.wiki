@@ -23,8 +23,11 @@ De 3e laag is Javascript. Met Javascript kan je mensen een leukere en interactiv
 ![Cake](https://github.com/maggness/PT/blob/main/Extras/images/cake.png)
 
 
+# Scope
+
+https://www.w3schools.com/js/js_scope.asp
+https://scotch.io/tutorials/understanding-scope-in-javascript
 
 # Context
-# Scope
 # Hoisting
 # Closure
