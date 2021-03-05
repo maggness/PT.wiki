@@ -16,10 +16,10 @@
 * [Templating engine](https://github.com/maggness/PT/wiki/templating)
 * [Database structure](https://github.com/maggness/PT/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/maggness/PT/wiki/javascript)
+* [Component](https://github.com/maggness/PT/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/maggness/PT/wiki/feedback)
+* [Progress](https://github.com/maggness/PT/wiki/progress)
+* [Resources](https://github.com/maggness/PT/wiki/resources)
