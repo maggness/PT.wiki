@@ -65,12 +65,12 @@ Zo neemt hij de naam van je MONGO_USER en het port wat je in voert en blijft er 
 ### Voorbeeld 4
 van
 ``` js
-app.listen(port, () => console.log("Yo Tim, de server is opgestart bij http://localhost:5181"))
+res.send('Gelukt :)')
 ```
 
 Naar
 ``` js
-app.listen(port, () => console.log(`Yo ${MONGO_USER}, de server is opgestart bij http://localhost:${port}`))
+res.send('gelukt')
 ```
 
-Zo neemt hij de naam van je MONGO_USER en het port wat je in voert en blijft er niet altijd tim staan met de port die ik grbuik.
+De :) is misschien leuk om naar te kijken maar heeft geen verdere toevoeging. Dus het kan er beter uit blijven
