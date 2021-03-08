@@ -1,6 +1,6 @@
 ## 1e Wireframe:
 
-![Profiel Wireframe](https://github.com/maggness/PT/blob/main/docs/images/WireframeProfile.png)![Select Wireframe](https://github.com/maggness/PT/blob/main/Extras/docs/WireframeSelect.png)
+![Profiel Wireframe](https://github.com/maggness/PT/blob/main/docs/images/WireframeProfile.png)![Select Wireframe](https://github.com/maggness/PT/blob/main/docs/images/WireframeSelect.png)
 
 Dit zijn de eerste wireframes die ik van mijn applicatie heb gemaakt. Heel simpel en zeker niet mooi maar je krijgt een idee van hoe ik het wil maken. 
 
