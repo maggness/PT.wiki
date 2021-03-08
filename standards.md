@@ -14,3 +14,31 @@
 - Variables worden geschreven in camelCase
 - Gebruik de Arrow function `( => )`
 - Geen `;` aan het einde van een regel.
+
+# Aangepaste code
+
+### Voorbeeld 1
+van
+``` js
+const genreCollection = db.collection('game')
+```
+
+Naar
+``` js
+const gameCollection = db.collection('game')
+```
+
+De namen moeten goed overeen komen met waar het aan gekoppelt is. Anders kan het onoverzichtelijk worden.
+
+### Voorbeeld 2
+van
+``` js
+const genreCollection = db.collection('game')
+```
+
+Naar
+``` js
+const gameCollection = db.collection('game')
+```
+
+De namen moeten goed overeen komen met waar het aan gekoppelt is. Anders kan het onoverzichtelijk worden.
