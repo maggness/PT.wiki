@@ -74,3 +74,16 @@ res.send('gelukt')
 ```
 
 De :) is misschien leuk om naar te kijken maar heeft geen verdere toevoeging. Dus het kan er beter uit blijven
+
+### Voorbeeld 5
+van
+``` js
+const databaseConnectie = connection.db('ProjectTech')
+```
+
+Naar
+``` js
+const db = connection.db('ProjectTech')
+```
+
+Het is soms wel fijner om het wat makkelijker op te schrijven als het wat vaker voor komt. Ook snap je dat db de database connectie is.
