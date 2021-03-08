@@ -10,7 +10,7 @@ Ik gebruik Atom als text editor. Deze gebruik ik nu al 5 jaar en vind het erg pr
 
 Dit is hoe Dark One eruit ziet:
 
-![Darkone Theme](https://github.com/maggness/PT/blob/main/Extras/images/darkone.PNG)
+![Darkone Theme](https://github.com/maggness/PT/blob/main/docs/images/darkone.PNG)
 
 # Packages
 
