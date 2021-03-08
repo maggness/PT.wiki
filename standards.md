@@ -33,12 +33,18 @@ De namen moeten goed overeen komen met waar het aan gekoppelt is. Anders kan het
 ### Voorbeeld 2
 van
 ``` js
-const genreCollection = db.collection('game')
+let s = {
+        name: "",
+        genre: ""
+      }
 ```
 
 Naar
 ``` js
-const gameCollection = db.collection('game')
+let hetSpel = {
+        name: "",
+        genre: ""
+      }
 ```
 
-De namen moeten goed overeen komen met waar het aan gekoppelt is. Anders kan het onoverzichtelijk worden.
+Ook hier was s niet duidelijk wat het is. Dus ik heb er een duidelijke naam aan gegeven zodat je weet wat je gebruikt.
