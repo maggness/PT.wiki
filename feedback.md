@@ -37,3 +37,25 @@ Had je toevallig al een git strategie uitgekozen? Ik zie die nog niet in je wiki
 Zo te zien ben je verder wel lekker op dreef. Ga vooral zo door! 👍🏻
 
 _https://github.com/cmda-bt/pt-course-20-21/issues/73_
+
+### Feedback `Back-end` van Jonah op `week 3` :
+
+Hey Tim,
+
+Je code ziet er goed uit man, en goed dat het uiteindelijk ook is gelukt. Let even wel op namen van variabelen zoals `genreCollection` die niet overeen komen met hun daadwerkelijke waardes (`genreCollection` is verbonden met de `game` collection. Da's best verwarrend).
+
+Zou je anders in een comment even kunnen zeggen waar je allemaal vast liep? Dan kunnen we die feedback meenemen voor de mensen die hierna blok tech gaan doen.
+
+Lekker bezig wel man, ga vooral zo door!
+
+### Feedback `Back-end` van Sam op `week 4` :
+
+Hey Tim, lekker bezig. Super dat je database nu werkt al was het met wat hulp van een student assistent (wat niet erg is). Je code ziet er al erg netjes en consistent uit maar een paar dingetjes om het nog beter te maken:
+
+mischien is het niet zo handig dat `hetSpel` hier globaal is, mischien kun je het beter stoppen in de context van je connectie
+github.com/fabian-vis/matching-app/wiki/Clean-Code#use-meaningful-and-pronounceable-variable-names
+Er staat hier een random comment met weinig betekenis github.com/maggness/PT/blob/main/server.j
+Kijk nog even goed naar je templates en maak je partials geen bij effecten hebben met extra tags
+ik zie hier nog een random `script` tag sluiten github.com/maggness/PT/blob/main/views/pages/index.ejs , haal die weg als je het niet nodig hebt
+Heb je hier de style tag nodig? Hoort dit niet in je css te staan github.com/maggness/PT/blob/main/views/partials/head.ejs
+Ga zo door!
