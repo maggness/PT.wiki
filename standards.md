@@ -48,3 +48,29 @@ let hetSpel = {
 ```
 
 Ook hier was s niet duidelijk wat het is. Dus ik heb er een duidelijke naam aan gegeven zodat je weet wat je gebruikt.
+
+### Voorbeeld 3
+van
+``` js
+app.listen(port, () => console.log("Yo Tim, de server is opgestart bij http://localhost:5181"))
+```
+
+Naar
+``` js
+app.listen(port, () => console.log(`Yo ${MONGO_USER}, de server is opgestart bij http://localhost:${port}`))
+```
+
+Zo neemt hij de naam van je MONGO_USER en het port wat je in voert en blijft er niet altijd tim staan met de port die ik grbuik.
+
+### Voorbeeld 4
+van
+``` js
+app.listen(port, () => console.log("Yo Tim, de server is opgestart bij http://localhost:5181"))
+```
+
+Naar
+``` js
+app.listen(port, () => console.log(`Yo ${MONGO_USER}, de server is opgestart bij http://localhost:${port}`))
+```
+
+Zo neemt hij de naam van je MONGO_USER en het port wat je in voert en blijft er niet altijd tim staan met de port die ik grbuik.
