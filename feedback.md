@@ -48,6 +48,8 @@ Zou je anders in een comment even kunnen zeggen waar je allemaal vast liep? Dan 
 
 Lekker bezig wel man, ga vooral zo door!
 
+_https://github.com/cmda-bt/be-course-20-21/issues/121_
+
 ## Feedback `Back-end` van Sam op `week 4` :
 
 Hey Tim, lekker bezig. Super dat je database nu werkt al was het met wat hulp van een student assistent (wat niet erg is). Je code ziet er al erg netjes en consistent uit maar een paar dingetjes om het nog beter te maken:
@@ -59,3 +61,5 @@ Kijk nog even goed naar je templates en maak je partials geen bij effecten hebbe
 ik zie hier nog een random `script` tag sluiten github.com/maggness/PT/blob/main/views/pages/index.ejs , haal die weg als je het niet nodig hebt
 Heb je hier de style tag nodig? Hoort dit niet in je css te staan github.com/maggness/PT/blob/main/views/partials/head.ejs
 Ga zo door!
+
+_https://github.com/cmda-bt/be-course-20-21/issues/123_
