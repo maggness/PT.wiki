@@ -19,7 +19,7 @@ gewoon uit als een lap text en daar hou ik niet zo van.
 # Gebruik van EJS
 
 Om EJS te gebruiken moet je boven in je javascript bestand dit zetten:
-``` ejs
+``` js
 app.set("view engine", "ejs")
 app.set("views", path.join(__dirname, "views"))
 ```
