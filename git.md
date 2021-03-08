@@ -19,3 +19,11 @@ Versie main branch test, Main test & main push test 2 // Er ging nog steeds iets
 1.2.1 // Paar foto's toegevoegd
 
 1.2.2 // Nog meer foto's toegevoegd
+
+1.2.3 // En nog meer foto's toegevoegd
+
+# 1.3.0+
+1.3.0 // Delete functie toegevoegd
+
+# 1.4.0+
+1.4.0 // Styling en functie klaar. JS voor joystick gemaakt
