@@ -1,10 +1,10 @@
 In ben begonnen met het installeren van bash en ubuntu. Dit ging niet heel erg soepel, maar is wel gelukt! :) Natuurlijk kwam ik al snel een probleem tegen: De dir waar ik in begon was mijn System32. Nou hier blijf ik het liefste vanaf dus ik wilde dit zo snel mogelijk veranderen. Na een tijd zoeken en proberen heb ik een oplossing gevonden: Het .bashrc bestand is een file die opgestart en gerunt wordt als je bash opent, dus als je daar aan de onderkant cd (de plek waar je wilt beginnen) zet navigeert hij altijd naar die plek. Ook heb ik een beetje lopen spelen met deze file en heb ik nu een klein dom welkom berichtje gemaakt als ik bash opstart. 
 
-![Welcome text bash](https://github.com/maggness/PT/blob/main/Extras/images/bashWelcome.PNG)
+![Welcome text bash](https://github.com/maggness/PT/blob/main/docs/images/bashWelcome.PNG)
 
 Wist ook nog van mijn stage van MBO dat je wat stomme dingen kon bekijken, zoals telnet towel.blinkenlights.nl. :)
 
-![Starwars Bash](https://github.com/maggness/PT/blob/main/Extras/images/StarwarsDing.PNG)
+![Starwars Bash](https://github.com/maggness/PT/blob/main/docs/images/StarwarsDing.PNG)
 
 Ik ben begonnen met tutorial.sh en het ging eigenlijk wel goed, was hier en daar even trial en error maar google was een grote hulp. Ook heb ik het samen met Fabian en Sietse gemaakt dus we konden elkaar goed helpen. Toen ik klaar was kwam er een code uit: _bWFnZ25lc3MK_.
 
@@ -14,7 +14,7 @@ Ik ben begonnen met tutorial.sh en het ging eigenlijk wel goed, was hier en daar
 
 De eerste week ben ik begonnen met de theorie en het installeren van alle benodigdheden zoals bash en npm. Ik heb geprobeerd om de opdrachten te maken van learnyounode alleen ging dat niet zo heel goed. Verder zijn de 4 opdrachten wel gelukt. Ik heb een package.json gemaakt en een start script gemaakt die een log.console laat zien. 
 
-![log.console](https://github.com/maggness/PT/blob/main/Extras/images/BackendWeek1Script.PNG)
+![log.console](https://github.com/maggness/PT/blob/main/docs/images/BackendWeek1Script.PNG)
 
 Ook heb ik camelcase en meme als dependencies en nodemon als devDependencie.
 
