@@ -1,6 +1,6 @@
 # Ik heb feedback gehad op mijn werk van backend via Github. 
 
-### Feedback `Front-end` van Jonah op `week 1`:
+## Feedback `Front-end` van Jonah op `week 1`:
 
 Netjes gedaan @maggness! Inderdaad alle opdrachten netjes gemaakt.
 
@@ -12,7 +12,7 @@ Mocht je nog verder willen proberen met learnyounode, schiet me een berichtje op
 
 _https://github.com/cmda-bt/be-course-20-21/issues/13_
 
-### Feedback `Front-end` van Jonah op `week 2`: 
+## Feedback `Front-end` van Jonah op `week 2`: 
 
 Hey Tim,
 
@@ -24,7 +24,7 @@ Verder ziet het ernaar uit dat je goed op weg bent, ga zo door!
 
 _https://github.com/cmda-bt/be-course-20-21/issues/75_
 
-### Feedback `Project-Tech` van Jonah op `week 2` :
+## Feedback `Project-Tech` van Jonah op `week 2` :
 
 Yo Tim!
 
@@ -38,7 +38,7 @@ Zo te zien ben je verder wel lekker op dreef. Ga vooral zo door! 👍🏻
 
 _https://github.com/cmda-bt/pt-course-20-21/issues/73_
 
-### Feedback `Back-end` van Jonah op `week 3` :
+## Feedback `Back-end` van Jonah op `week 3` :
 
 Hey Tim,
 
@@ -48,7 +48,7 @@ Zou je anders in een comment even kunnen zeggen waar je allemaal vast liep? Dan 
 
 Lekker bezig wel man, ga vooral zo door!
 
-### Feedback `Back-end` van Sam op `week 4` :
+## Feedback `Back-end` van Sam op `week 4` :
 
 Hey Tim, lekker bezig. Super dat je database nu werkt al was het met wat hulp van een student assistent (wat niet erg is). Je code ziet er al erg netjes en consistent uit maar een paar dingetjes om het nog beter te maken:
 
