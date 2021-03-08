@@ -19,13 +19,13 @@ gewoon uit als een lap text en daar hou ik niet zo van.
 # Gebruik van EJS
 
 Om EJS te gebruiken moet je boven in je javascript bestand dit zetten:
-```
+``` ejs
 app.set("view engine", "ejs")
 app.set("views", path.join(__dirname, "views"))
 ```
 
 Als je data in ejs wilt laten zien moet je `<%= %>` gebruiken, klein voorbeeld:
-```
+``` ejs
 <% spel.forEach(function(hetSpel) { %>
   <%= hetSpel.name %> | <%= hetSpel.genre %>
 <% });%>
