@@ -77,5 +77,24 @@ _Understanding Scope and Context in JavaScript | Ryan Morr. (2013, 16 augustus).
 _this - JavaScript | MDN. (2021, 19 februari). developer.mozilla.org. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this_
 
 # Hoisting
+is het standaardgedrag van JavaScript om declaraties naar boven te verplaatsen dus je kan een variabele aanmaken nadat deze is gebruikt. Hier is een klein voorbeeld:
+``` js
+x = 5; // Assign 5 to x
+
+elem = document.getElementById("demo"); // Find an element
+elem.innerHTML = x;                     // Display x in the element
+
+var x; // Declare x
+```
+
+### Let en Const
+Variabelen gedefinieerd met `let` en `const` worden naar de bovenkant van het blok gehesen, maar worden niet geïnitialiseerd. Dat betekent dat de code op de hoogte is dat er een variabele is, maar dat deze pas gebruikt kan worden als het gedeclareerd is want anders krijg je de fout `ReferenceError`. 
+
+``` js
+gameName = "Destiny";
+let gameName;
+
+// Dit zorgt voor een ReferenceError
+```
 
 # Closure
