@@ -1,4 +1,4 @@
-# Mijn text editor!!!!!!!!!!!!!!!!!!!!!!!!!! nog naar kijken
+# Mijn text editor
 
 Ik gebruik Atom als text editor. Deze gebruik ik nu al 5 jaar en vind het erg prettig werken. Onderzoek naar thema's heb ik ook gedaan, en bij atom heb je er echt veel. Mijn top 3:
 
