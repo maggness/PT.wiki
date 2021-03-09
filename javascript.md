@@ -97,4 +97,13 @@ let gameName;
 // Dit zorgt voor een ReferenceError
 ```
 
+### Best practice
+Het is het beste als je de variabelen gedefinieerd voordat je ze gaat aanroepen om gedoe te voorkomen.
+
+_JavaScript Hoisting. (z.d.). w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_hoisting.asp_
+
+_Wakio, M. (2021, 25 februari). Understanding Hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript_
+
+_JavaScript Hoisting Explained By Examples. (2020, 30 april). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-hoisting/_
+
 # Closure
