@@ -127,3 +127,5 @@ _Wakio, M. (2021, 25 februari). Understanding Hoisting in JavaScript. DigitalOce
 _JavaScript Hoisting Explained By Examples. (2020, 30 april). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-hoisting/_
 
 # Closure
+
+Je heb variabeles bij Global of local zijn, [hier]() kan je daar meer over lezen. De globale variabeles kunnen weer local gemaakt worden door closure. Een closure is een functie in JavaScript waarbij een binnenste functie toegang heeft tot de variables van de buitenste (parent) functie.
