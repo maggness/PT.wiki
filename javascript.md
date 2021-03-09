@@ -25,6 +25,20 @@ De 3e laag is Javascript. Met Javascript kan je mensen een leukere en interactiv
 
 # Scope
 
+Scope gaat over welke functies de variables kunnen zien. 
+### Global variables
+
+Dit zijn variables die buiten een functie staan en hierdoor kunnen alle functies deze variables zien.
+``` js
+const game = "Destiny"
+
+function theGame() {
+    console.log(game);
+}
+
+console.log(game); // Je ziet "Destiny" in de console
+theGame(); // Je ziet "Destiny" in de console
+```
 https://www.w3schools.com/js/js_scope.asp
 
 https://scotch.io/tutorials/understanding-scope-in-javascript
