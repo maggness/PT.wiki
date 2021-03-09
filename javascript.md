@@ -49,6 +49,26 @@ function theGame()
 
 Het handige aan de globale variables is dat alle functies hier dus toegang tot hebben, zo hoef je niet voor elke functie een variable aan te maken. 
 
+### The Scope Chain
+
+Voor elke execution context is er een scope chain aan gekoppeld. De scope chain bevat het variabele object voor elke execution context in de execution stack. Voorbeeld:
+``` js
+function first() {
+    second();
+    function second() {
+        third();
+        function third() {
+            fourth();
+            function fourth() {
+                // do something
+            }
+        }
+    }   
+}
+first();
+```
+Zo heeft de fourth function toegang to alle variables, maar de third function niet de variables van de fourth function 
+
 _Graceful degradation versus progressive enhancement - W3C Wiki. (z.d.). www.w3.org. Geraadpleegd op 11 februari 2021, van https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement_
 
 _JavaScript Scope. (z.d.). w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_scope.asp_
