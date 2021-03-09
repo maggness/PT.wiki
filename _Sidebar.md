@@ -7,7 +7,7 @@
 * [Design & Styling](https://github.com/maggness/PT/wiki/design)
 
 ## Configuration
-* [Version Control !nog naar kijken](https://github.com/maggness/PT/wiki/git)
+* [Version Control](https://github.com/maggness/PT/wiki/git)
 * [Text Editor !nog naar kijken](https://github.com/maggness/PT/wiki/editor)
 * [Command Line !nog naar kijken](https://github.com/maggness/PT/wiki/cli)
 * [Coding standards](https://github.com/maggness/PT/wiki/standards)
