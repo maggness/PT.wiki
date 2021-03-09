@@ -53,7 +53,28 @@ _Graceful degradation versus progressive enhancement - W3C Wiki. (z.d.). www.w3.
 
 _JavaScript Scope. (z.d.). w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_scope.asp_
 
+_Understanding Scope and Context in JavaScript | Ryan Morr. (2013, 16 augustus). ryanmorr.com. http://ryanmorr.com/understanding-scope-and-context-in-javascript/_
+
 # Context
+De context heeft te maken met `this`, en wat is dit `this` dan? Nou dat ga ik mooi even uitleggen! De waarde van `this` ligt aan waar dit wordt aangeroepen. Als je dit globaal aanroept laat het alles zien, dit komt omdat this gekoppelt is met een object en in dat geval is het de window. Als je `this` zou aanroepen in een object neemt hij alles van het object zien. 
+
+Om het op een andere manier te vertellen: Stel je voor je vraagt aan een kind: Wat wil je eten? dan wijst hij naar het menu dus dan zie je gewoon het hele menu. Als je het specifieker vraagt zoals "Welke snack wil je?" dan gaat hij naar een snack wijzen. Simpele wenzens die kinderen.
+
+Ook een voorbeeldje in code:
+``` js
+const test = {
+  prop: 42,
+  func: function() {
+    return this.prop;
+  },
+};
+
+console.log(test.func());
+// expected output: 42
+```
+_Understanding Scope and Context in JavaScript | Ryan Morr. (2013, 16 augustus). ryanmorr.com. http://ryanmorr.com/understanding-scope-and-context-in-javascript/_
+
+_this - JavaScript | MDN. (2021, 19 februari). developer.mozilla.org. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this_
 
 # Hoisting
 
