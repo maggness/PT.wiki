@@ -20,7 +20,7 @@ Laag 2 is de CSS. Hiermee style je dat pagina en maak je alles mooi. Maar als zi
 
 De 3e laag is Javascript. Met Javascript kan je mensen een leukere en interactive ervering geven op je website. Als je terug kijkt naar de metafoor zijn dit de kaarsje op de taart
 
-![Cake](https://github.com/maggness/PT/blob/main/docs/images/cake.png)
+![Cake](https://github.com/maggness/PT/blob/main/docs/images/cake.png) (geen leugen)
 
 ## Hoe ik het in mijn app toepas:
 - CSS, Ik gebruik css om de user experience van mijn app beter te maken. Als deze css weg zou vallen ziet het er niet mooi uit, maar is de app nog steeds te gebruiken.
