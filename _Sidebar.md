@@ -22,7 +22,6 @@
 * [Context](https://github.com/maggness/PT/wiki/javascript#Context)
 * [Hoisting](https://github.com/maggness/PT/wiki/javascript#Hoisting)
 * [Closure](https://github.com/maggness/PT/wiki/javascript#Closure)
-* [Component](https://github.com/maggness/PT/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/maggness/PT/wiki/feedback)
