@@ -25,5 +25,3 @@
 
 ## Meta 
 * [Feedback](https://github.com/maggness/PT/wiki/feedback)
-* [Progress](https://github.com/maggness/PT/wiki/progress)
-* [Resources](https://github.com/maggness/PT/wiki/resources)
