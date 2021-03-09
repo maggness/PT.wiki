@@ -35,14 +35,26 @@ const game = "Destiny"
 function theGame() {
     console.log(game);
 }
-
-console.log(game); // Je ziet "Destiny" in de console
-theGame(); // Je ziet "Destiny" in de console
 ```
-https://www.w3schools.com/js/js_scope.asp
 
-https://scotch.io/tutorials/understanding-scope-in-javascript
+### Local variables
+Dit zijn de variables die je in een functie aanmaakt. Hierdoor kunnen ze niet gebruikt worden buiten deze functie. Als je deze variable dan aan probeert te groepen is deze "Undefined". 
+
+``` js
+function theGame()
+    const game = "Destiny"
+    console.log(game);
+}
+```
+
+Het handige aan de globale variables is dat alle functies hier dus toegang tot hebben, zo hoef je niet voor elke functie een variable aan te maken. 
+
+_Graceful degradation versus progressive enhancement - W3C Wiki. (z.d.). www.w3.org. Geraadpleegd op 11 februari 2021, van https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement_
+
+_JavaScript Scope. (z.d.). w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_scope.asp_
 
 # Context
+
 # Hoisting
+
 # Closure
