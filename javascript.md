@@ -128,4 +128,26 @@ _JavaScript Hoisting Explained By Examples. (2020, 30 april). JavaScript Tutoria
 
 # Closure
 
-Je heb variabeles bij Global of local zijn, [hier](https://github.com/maggness/PT/wiki/javascript#scope) kan je daar meer over lezen. De globale variabeles kunnen weer local gemaakt worden door closure. Een closure is een functie in JavaScript waarbij een binnenste functie toegang heeft tot de variables van de buitenste (parent) functie.
+Je heb variabeles bij Global of local zijn, [hier](https://github.com/maggness/PT/wiki/javascript#scope) kan je daar meer over lezen. De globale variabeles kunnen weer local gemaakt worden door closure. Een closure is een functie in JavaScript waarbij een binnenste functie toegang heeft tot de variables van de buitenste (parent) functie. Voorbeeld:
+``` js
+function buildName(name) { 
+    var greeting = "Hello, " + name + "!"; 
+    var sayName = function() {
+        var welcome = greeting + " Welcome!";
+        console.log(greeting); 
+    };
+    return sayName; 
+}
+
+var sayMyName = buildName("John");
+sayMyName();  // Hello, John. Welcome!
+sayMyName();  // Hello, John. Welcome!
+sayMyName();  // Hello, John. Welcome!
+```
+Hier is `sayName()` een closure. Een closure is een function die toegang heeft tot de variabele vanuit het bereik van een andere function. Dit doe je door een function binnen een function te creëren. De uiterlijke function heeft natuurlijk geen toegang tot de innerlijke scope.
+
+_JavaScript Function Closures. (z.d.). w3schools.com. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_function_closures.asp_
+
+_Closures in Javascript for beginners. (z.d.). CodinGame. Geraadpleegd op 9 maart 2021, van https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners_
+
+_Closures - JavaScript | MDN. (2021, 19 februari). developer.mozilla.org. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures_
