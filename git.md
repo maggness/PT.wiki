@@ -27,3 +27,14 @@ Versie main branch test, Main test & main push test 2 // Er ging nog steeds iets
 
 # 1.4.0+
 1.4.0 // Styling en functie klaar. JS voor joystick gemaakt
+
+1.4.1 // Heroku deployment poging 1
+
+1.4.2 // Heroku deployment poging 2
+
+#1.5.0+
+1.5.0 // Back-end A1 klaarmaken / Eslint installeren
+
+1.5.1 // Readme Update
+
+1.5.2 // Nog een readme update
