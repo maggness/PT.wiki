@@ -4,7 +4,13 @@ Ik zit op Windows en er waren een paar dingen die ik moest regelen voordat ik de
 
 Eerst stap was via `instelling > Update and Security > For Developers > En dan moet je developer mode aan zetten`.
 
-Als dit gebeurt is moet je de `control panel openen > drukken op programma's > Turn Windows features on or off > Dan moet je Windows Subsystem for Linux` aan zetten.
+Als dit gebeurt is moet je de `control panel openen > drukken op programma's > Turn Windows features on or off > Dan moet je Windows Subsystem for Linux` aan zetten. Dan moet je ook even je computer herstarten.
+
+Als dit gedaan is moet je naar de windows store gaan en ubuntu installeren en dit openen. Als alles hiervan geinstalleerd is kan je bash openen via windows zoeken.
+
+Navigeer via `cd` naar de folder waar jij je project heb staan.
+
+Installeer node en npm, dit kan je doen door `$ sudo apt install node` en `$ sudo npm install` te doen in bash.
 
 ## Mijn eerste installatie
 In ben begonnen met het installeren van bash en ubuntu. Dit ging niet heel erg soepel, maar is wel gelukt! :) Natuurlijk kwam ik al snel een probleem tegen: De dir waar ik in begon was mijn System32. Nou hier blijf ik het liefste vanaf dus ik wilde dit zo snel mogelijk veranderen. Na een tijd zoeken en proberen heb ik een oplossing gevonden: Het .bashrc bestand is een file die opgestart en gerunt wordt als je bash opent, dus als je daar aan de onderkant cd (de plek waar je wilt beginnen) zet navigeert hij altijd naar die plek. Ook heb ik een beetje lopen spelen met deze file en heb ik nu een klein dom welkom berichtje gemaakt als ik bash opstart. 
