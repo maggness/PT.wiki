@@ -22,6 +22,10 @@ De 3e laag is Javascript. Met Javascript kan je mensen een leukere en interactiv
 
 ![Cake](https://github.com/maggness/PT/blob/main/docs/images/cake.png)
 
+## Hoe ik het in mijn app toepas:
+- CSS, Ik gebruik css om de user experience van mijn app beter te maken.
+- Javascript, Dit gebruik ik om de interactie met de app leuker en interactiever te maken. 
+- Als je een form nog niet heb ingevuld wordt je herinnert dat het ingevoerd moet worden.
 
 # Scope
 
