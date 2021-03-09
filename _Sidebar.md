@@ -9,7 +9,7 @@
 ## Configuration
 * [Version Control !nog naar kijken](https://github.com/maggness/PT/wiki/git)
 * [Text Editor !nog naar kijken](https://github.com/maggness/PT/wiki/editor)
-* [Command Line](https://github.com/maggness/PT/wiki/cli)
+* [Command Line !nog naar kijken](https://github.com/maggness/PT/wiki/cli)
 * [Coding standards](https://github.com/maggness/PT/wiki/standards)
 * [Deployment](https://github.com/maggness/PT/wiki/deployment)
 ## Server-side
