@@ -27,6 +27,7 @@ De 3e laag is Javascript. Met Javascript kan je mensen een leukere en interactiv
 - Javascript, Dit gebruik ik om de interactie met de app leuker en interactiever te maken. Als de Javascript weg zou vallen is de interactie minder leuk maar werkt de app nog goed.
 - Als je een form nog niet heb ingevuld wordt je herinnert dat het ingevoerd moet worden. Je kan niet de fout maken en de database vullen met niets.
 - Foto's hebben een alt, als de foto's niet in kunnen laden kan je aflezenen van de alt wat er hoort te staan.
+- Als je iets delete krijg je een bericht te zien dat je het verwijderen gelukt is.
 
 # Scope
 
