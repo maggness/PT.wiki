@@ -13,3 +13,5 @@ Cluster > Database > Collection
 Je kan mongoDB werkend krijgen door de documentatie te volgen: [Documentatie](https://docs.mongodb.com/guides/server/drivers/)
 
 Hier log je in, maak je een cluster en een collection.
+
+Dan moet je de URI nemen en die gebruiken in je applicatie. [In mijn readme](https://github.com/maggness/PT#the-database) kan je er meer over lezen
