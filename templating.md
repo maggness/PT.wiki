@@ -16,6 +16,17 @@ console.log(pug.renderFile('template.pug', {
 // "<p>Timothy's Pug source code!</p>"
 ```
 
+de .pug file ziet er zo uit:
+``` pug
+html(lang='en')
+ head
+   title Hello, World!
+ body
+   h1 Hello, World!
+   div.remark
+     p Pug rocks!
+```
+
 ## Ejs 
 
 Ik vind Ejs wel heel fijn werken omdat het me een beetje doet denken aan PHP. Het is overzichtelijk
