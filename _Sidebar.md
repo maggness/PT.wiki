@@ -12,6 +12,7 @@
 * [Command Line](https://github.com/maggness/PT/wiki/cli)
 * [Coding standards](https://github.com/maggness/PT/wiki/standards)
 * [Deployment](https://github.com/maggness/PT/wiki/deployment)
+* [Git Strategie](https://github.com/maggness/PT/wiki/gitstrat)
 ## Server-side
 * [Templating engine](https://github.com/maggness/PT/wiki/templating)
 * [Database structure](https://github.com/maggness/PT/wiki/database)
