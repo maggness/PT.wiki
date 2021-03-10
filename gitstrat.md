@@ -8,5 +8,5 @@ Om mijn git op orde te houden heb ik een paar regels
 
 Om te pushen naar github doorloop ik dit:
 * `$ git add .`
-* `$ git commit -m"versie // bericht"
+* `$ git commit -m"versie // bericht"`
 * `$ git push`
