@@ -22,4 +22,43 @@ Ik gebruik zelf de packages atom-beautify & teletype.
 
 # Linters
 
-Ik heb gekozen om ESlint te gebruiken. 
+Ik heb gekozen om ESlint te gebruiken, Atom heeft veel support en verschillende packages om talen te supporten. Ik heb een handige tutorial gevonden: [de video](https://www.youtube.com/watch?v=r6jYt1qxmao&ab_channel=SethHenderson)
+
+Eerst moet je in bash dingen installeren:
+`$ npm install -g eslint`
+
+Je moet een package.json hebben, dat kan je doen met `npm init`
+
+Als je dit gedaan heb kan je eslint --init doen, dan krijg je allemaal vragen. Als je deze beantwoord wordt er een file gemaakt. `.eslintrc.js` Hier staan de configs in. Die van mij ziet er zo uit:
+``` js
+module.exports = {
+    'env': {
+        'browser': true,
+        'es2021': true
+    },
+    'extends': 'eslint:recommended',
+    'parserOptions': {
+        'ecmaVersion': 12,
+        'sourceType': 'module'
+    },
+    'rules': {
+       'quotes': [
+           'error',
+           'single'
+       ],
+       'semi:': [
+           'error',
+           'always'
+       ]
+   }
+};
+
+```
+Als dit gedaan is moet je naar de settings van atom gaan en naar install. Hier kan je zoeken naar packages.
+
+Je moet zoeken naar deze packages en deze installeren:
+- `linter-eslint`
+- `linter`
+- `linter-ui-default`
+
+Als je dit gedaan heb staat linter aan. Je kan altijd in de `.eslintrc.js`
