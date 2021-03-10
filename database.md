@@ -5,3 +5,6 @@
 | _id | ObjectId | Id mongodb |
 | name | string | Destiny 2 |
 | genre| string | MMO |
+
+De structuur van mongoDB zit zo inelkaar:
+Cluster > Database > Collection > Je table
