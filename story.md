@@ -2,7 +2,7 @@
 
 _Wanneer ik_ zin heb om een spel te spelen met iemand, _wil ik_ kunnen zoeken op games, _zodat ik_ iemand kan vinden voor een bepaald spel.
 
-_Wanneer ik_ iemand van mijn niveu zoek, _wil ik_ mensen op niveu kunnen zien, _zodat ik_ makkelijk een keuze kan maken
+_Wanneer ik_ iemand van mijn niveau zoek, _wil ik_ mensen op niveau kunnen zien, _zodat ik_ makkelijk een keuze kan maken
 
 _Wanneer ik_ iemand tegen kom, _wil ik_ een bericht kunnen sturen, _zodat ik_ kan afspreken om iets te spelen.
 
