@@ -22,4 +22,4 @@ Ik gebruik zelf de packages atom-beautify & teletype.
 
 # Linters
 
-Voor de linters en beautifiers is het simpel, atom heeft zelf automatisch packages geinstalleerd die werken als linters. Ze zetten automatisch een sluit tag neer als je een tag opent en zorgen ervoor dat mijn code mooi blijft. Ook heb je bijvoorbeeld een backet matcher die de brackets in een andere kleur laat zien als je ze plaatst zodat je die makkelij kan zien. Voor atom kan je wel nog een package downloaden voor een "echte" linter. Als je deze package installeert moet je wel nog de goede talen erbij installeeren. Dus ik heb ook linter-jshint, linter-tidy en linter-csslint geinstalleerd. 
+Ik heb gekozen om ESlint te gebruiken. 
