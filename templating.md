@@ -33,6 +33,8 @@ Ik vind Ejs wel heel fijn werken omdat het me een beetje doet denken aan PHP. He
 en lekker te gebruiken. Ik heb hierom ook deze gekozen. Het opzetten was wel simpel en het werkt
 zoals het moet. Ik vind het ook overzichtelijk hoe je de code moet typen: `<% voorbeeld %>`
 
+Ejs kan je installeren door `$ npm install ejs` in bash te zetten.
+
 Om EJS te gebruiken moet je boven in je javascript bestand dit zetten:
 ``` js
 let ejs = require('ejs');
