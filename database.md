@@ -1,6 +1,6 @@
 # De database
 
-De structuur van mongoDB zit zo inelkaar:
+De structuur van mongoDB zit zo in elkaar:
 Cluster > Database > Collection > Je table
 
 ### Ingevulde table
