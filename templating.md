@@ -41,3 +41,15 @@ Op deze manier kan je door de database heen gaan en een lijst laten zien van de 
 
 Bij handlebars maak je gebruik van deze haakjes voor de code `{}`. Veel van de code ziet er
 gewoon uit als een lap text en daar hou ik niet zo van.
+
+Om handlebars te installeren moet je `$ npm install handlebars` in bash invoeren.
+
+En bovenin je .js file zet je dit neer:
+``` js
+const Handlebars = require("handlebars");
+```
+
+In de .hbs file kan je dingen aanroepen vanuit de .js, klein voorbeeld:
+``` hbs
+<p>{{firstname}} {{lastname}}</p>
+```
